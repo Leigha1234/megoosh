@@ -2414,7 +2414,13 @@
     transform: none;
     box-shadow: none;
 }
-    </style>
+    
+.hero-image img, .waitlist-image img { object-fit: contain; display: block; }
+.hero-image, .waitlist-image { background: #50301e; }
+.hero-image::after, .waitlist-image::after { display: none; }
+.hero-shell:hover .hero-image img { transform: none; }
+.food-disclaimer { color: rgba(255,255,255,.85); font-size: .85rem; line-height: 1.65; margin: 0 0 24px; max-width: 100%; }
+</style>
 </head>
 
 
@@ -2536,7 +2542,7 @@
                     <p class="tagline-line">love eating again.</p>
 
                     <p class="hero-intro">
-                        If food suddenly feels like a minefield, you're not alone. I'm meg, and I'm here to help when you're avoiding certain foods and don't know where to start. With practical everyday ideas, I can help you get your favourites back on the table, making food feel simpler, realistic and enjoyable again.
+                        If food suddenly feels like a minefield, you're not alone, we're here to help when you're avoiding certain foods and don't know where to start. With practical everyday ideas, we can help take the pressure off and get your favourites back on the table, making food feel simpler, realistic and enjoyable again.
                     </p>
 
                     <div class="hero-actions">
@@ -2566,8 +2572,8 @@
                 <div class="hero-image">
 
                     <img
-                        src="images/meg no headphones.png"
-                        alt="Meg thinking about what she can eat"
+                        src="images/meet-the-family.webp"
+                        alt="Meet the megoosh family in the kitchen"
                     >
 
                 </div>
@@ -2664,7 +2670,7 @@
                         </p>
 
                         <p>
-                            That's where I come in. I help take the pressure off when you're avoiding certain foods, without turning your whole life upside down. We'll make the most of what already works in your house, find new favourites, and make the whole “what do I eat?” thing feel a bit easier.
+                            That's where we come in. We can help take the pressure off when you're avoiding certain foods, without turning your whole life upside down. We'll make the most of what already works in your house, find new favourites, and make the whole “what do I eat?” thing feel a bit easier.
                         </p>
 
                     </div>
@@ -2793,7 +2799,7 @@
                         <div class="audience-content">
                             <h3>if you've no idea where to start</h3>
                             <p>
-                                You've been told you need to avoid several foods. You really want to give it a go, but it all feels overwhelming. Don't panic, I'll help you work it out one step at a time.
+                                You've been told you need to avoid several foods. You really want to give it a go, but it all feels overwhelming. Don't panic, we'll help you work it out one step at a time.
                             </p>
                         </div>
 
@@ -2813,7 +2819,7 @@
                         <div class="audience-content">
                             <h3>if you're newly free-from</h3>
                             <p>
-                                The labels are confusing, and the supermarket feels like a minefield. I'll help you find practical solutions and familiar meals so you can actually love eating again.
+                                The labels are confusing, and the supermarket feels like a minefield. We'll help you find practical solutions and familiar meals so you can actually love eating again.
                             </p>
                         </div>
 
@@ -2857,7 +2863,7 @@
                     </h2>
 
                     <p class="body-large">
-                        I'm not here to make your life revolve around food. I want to help you get to the point where “what can I eat?” feels easier.
+                        We're not here to make your life revolve around food. We want to help you reach a point where “what can I eat?” feels easier.
                     </p>
 
 
@@ -2939,11 +2945,11 @@
 
 
                         <h2>
-                            i'm nearly ready for you.
+                            we're nearly ready for you.
                         </h2>
 
                         <p>
-                            I'm building something to make everyday food
+                            We're building something to make everyday food
                             feel much less overwhelming. Leave your email
                             and you'll be one of the first to know when
                             the doors open.
@@ -2979,7 +2985,7 @@
                             class="success-message"
                             role="status"
                         >
-                            You're on the list ♡ I'll be in touch when it's ready.
+                            You're on the list ♡ we'll be in touch when it's ready.
                         </div>
 
                     </div>
@@ -2988,8 +2994,8 @@
                     <div class="waitlist-image">
 
                         <img
-                            src="images/meg-cooking.jpeg"
-                            alt="Meg cooking in the kitchen"
+                            src="images/food-gets-complicated.jpeg"
+                            alt="The megoosh team with the recipe hub app"
                             loading="lazy"
                         >
 
@@ -3030,7 +3036,7 @@
                     <p>
                         Whether you're wondering about the launch,
                         want to know if this is right for you or just
-                        aren't sure where to start, send me a message.
+                        aren't sure where to start, send us a message.
                     </p>
 
                 </header>
@@ -3052,8 +3058,8 @@
                             </h3>
 
                             <p>
-                                Pop your message over and I'll get back to you
-                                as soon as I can.
+                                Pop your message over and we'll get back to you
+                                as soon as we can.
                             </p>
 
                         </div>
@@ -3417,6 +3423,7 @@
             </div>
 
 
+            <p class="food-disclaimer">megoosh® is designed for people with food intolerances or who choose to avoid certain foods. If you have a food allergy or coeliac disease, you can use it for meal ideas, but please follow your usual guidance and check food labels, as megoosh® can’t check for cross-contamination.</p>
             <div class="footer-bottom">
 
                 <span>
